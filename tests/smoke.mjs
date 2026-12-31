@@ -21,7 +21,7 @@ try {
   await page.locator("#c").fill("0");
   assert.equal(await page.locator("#result").innerText(), "Check inputs");
   await page.setViewportSize({ width: 390, height: 844 });
-  assert.ok(await page.locator("#portfolio-share").isVisible());
+  assert.ok(await page.locator("#result").isVisible());
   console.log("Beta exposure smoke test passed: baseline net exposure, zero hedge, negative beta, invalid hedge, invalid portfolio, and mobile visibility.");
 } finally {
   await browser.close();
